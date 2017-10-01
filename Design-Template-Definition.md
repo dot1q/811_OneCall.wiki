@@ -8,15 +8,15 @@ Template Design Requirements and Considerations
 
 JSON Object Definitions
 
-Top level (Object):
+### Top level (Object):
 * name (String) - Template name to be used in configuration file
 * message_start_text (String) - String used to search for start of the locate document
 * expressions (Object) - See Expression level section
 
-Expression level (Object):
+### Expression level (Object):
 * rules (Array) - See Rule level section
 
-Rule level (Object):
+### Rule level (Object):
 * ruleName (String) - Human readable rule name
 * canRepeat (Boolean) - Defines if rule can repeat more than once
 * name (String) - Required when canRepeat is true, sets the key name on which to build an array of extract values in response object
@@ -26,7 +26,7 @@ Rule level (Object):
 * minStartLine (Number) - Sets the minimum allowed line number on which the parser will start its search (useful when attempting to reduce the number of useless iterations over the body)
 * parameters (Array) - See Rule Parameter level sections
 
-Rule Parameter level (Object):
+### Rule Parameter level (Object):
 name: (String) - Key name used when building the parsed response object
 column: (Number) - The line column on which to start parsing message.
 maxLength: (Number) [OPTIONAL] - The maximum length on which to extract information from line [If not defined, the max length is the last character or array]

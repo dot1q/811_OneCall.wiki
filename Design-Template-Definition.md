@@ -1,4 +1,4 @@
-Template Design Requirements and Considerations
+# Template Design Requirements and Considerations
 * Locate templates shall be interchangeable and support customization
 * Files shall be located in the bo_server/locates/templates
 * Templates shall be of type JSON 
@@ -6,7 +6,7 @@ Template Design Requirements and Considerations
 * Templates shall be verified upon service startup
 
 
-JSON Object Definitions
+# JSON Object Definitions
 
 ### Top level (Object):
 * name (String) - Template name to be used in configuration file

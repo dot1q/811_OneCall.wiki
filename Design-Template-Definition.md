@@ -27,8 +27,8 @@
 * parameters (Array) - See Rule Parameter level sections
 
 ### Rule Parameter level (Object):
-name: (String) - Key name used when building the parsed response object
-column: (Number) - The line column on which to start parsing message.
-maxLength: (Number) [OPTIONAL] - The maximum length on which to extract information from line [If not defined, the max length is the last character or array]
-multiline: (Boolean) [OPTIONAL] - I response spans multiple lines
-multilinePrefix: (String) [REQUIRED IF MULTILINE EXISTS] - Prefix text on which to search for when parsing on multiple lines (If valid prefix is not found, parser moves onto next rule)
+* name: (String) - Key name used when building the parsed response object
+* column: (Number) - The line column on which to start parsing message.
+* maxLength: (Number) [OPTIONAL] - The maximum length on which to extract information from line [If not defined, the max length is the last character or array]
+* multiline: (Boolean) [OPTIONAL] - I response spans multiple lines
+* multilinePrefix: (String) [REQUIRED IF MULTILINE EXISTS] - Prefix text on which to search for when parsing on multiple lines (If valid prefix is not found, parser moves onto next rule)

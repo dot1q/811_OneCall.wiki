@@ -47,3 +47,28 @@ The following requirements exist for a storage object
 * creationUser
 * lastUpdateUser
 * locateData - Object
+
+## locateData object
+* ticketNumber
+* updatedBy
+* originalCallDate
+* responseDueDate
+* expirationDate
+* companyName
+* companyContactName
+* companyContactAddress
+* companyContactEmail
+* companyContactFax
+* companyContactPhone
+* companyContactJobSitePhone
+* companyContactAddress
+* typeOfWork
+* workBeingDoneFor
+* digSiteState
+* digSiteCounty
+* digSitePlace
+* digSiteAddress
+* digSiteStreet
+* digSiteWorkExtent
+* digSiteRemarks
+* digSiteGeom - WKT 

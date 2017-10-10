@@ -35,3 +35,15 @@
 * maxLength: (Number) [OPTIONAL] - The maximum length on which to extract information from line [If not defined, the max length is the last character or array]
 * multiline: (Boolean) [OPTIONAL] - I response spans multiple lines
 * multilinePrefix: (String) [REQUIRED IF MULTILINE EXISTS] - Prefix text on which to search for when parsing on multiple lines (If valid prefix is not found, parser moves onto next rule)
+
+# Storage Object Structure
+The storage object shall be a JSON object that is considered a 'common' format between templates and db engines. The storage object will define what values are permitted between CRUD operations and display to the UI. Many templates may exist within the application instance and various types of database engines may be used with said instance. Therefore, a common object structure communicated between the back end and database must be achieved. 
+
+The following requirements exist for a storage object
+* The storage object operations shall contain the following values
+* _id
+* creationTime
+* lastUpdateTime
+* creationUser
+* lastUpdateUser
+* locateData - Object

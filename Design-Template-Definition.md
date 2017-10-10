@@ -3,7 +3,10 @@
 * Files shall be located in the bo_server/locates/templates
 * Templates shall be of type JSON 
 * Templates shall contain a valid JSON object
+* Templates shall contain an expressions object for parsing rules
+* Templates shall contain a storage object for storage rules (Object storage object template section) 
 * Templates shall be verified upon service startup
+
 
 
 # JSON Object Definitions
